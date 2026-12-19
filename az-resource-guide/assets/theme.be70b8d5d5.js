@@ -1,0 +1,1 @@
+try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('fs2');if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}

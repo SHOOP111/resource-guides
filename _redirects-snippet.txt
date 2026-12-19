@@ -1,0 +1,10 @@
+# Optional: add to _redirects if you also want the .html-style links to land on the folder pages.
+# (/free-and-cheap-hacks already redirects to /az-resource-guide/ in your current _redirects; keep those three lines.)
+/arizona-resource-guide            /az-resource-guide/   301
+/arizona-resource-guide/           /az-resource-guide/   301
+/az-resource-guide.html            /az-resource-guide/   301
+/california-resources-guide.html   /california-resources-guide/   301
+/nevada-resources-guide.html       /nevada-resources-guide/   301
+/colorado-resources-guide.html     /colorado-resources-guide/   301
+/new-york-resources-guide.html     /new-york-resources-guide/   301
+/new-mexico-resources-guide.html   /new-mexico-resources-guide/   301

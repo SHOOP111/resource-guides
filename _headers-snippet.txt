@@ -1,0 +1,62 @@
+# --- Resource guides (Arizona, California, Nevada, Colorado, New York, New Mexico) ---------------------------
+# Paste this block into _headers below the /contact block. It is the same policy as /contact: Cloudflare Turnstile
+# plus the forms app, because each guide has a Report a Problem form that posts to forms.coreymcdaniel.com/f/contact.
+# The pages have no inline code or styles (CSS and JS are files in each page's folder) and use the site's own fonts.
+# Nothing here was applied to the live site.
+/az-resource-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/az-resource-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/california-resources-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/california-resources-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/nevada-resources-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/nevada-resources-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/colorado-resources-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/colorado-resources-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/new-york-resources-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/new-york-resources-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/new-mexico-resources-guide
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+/new-mexico-resources-guide/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://forms.coreymcdaniel.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.coreymcdaniel.com; frame-ancestors 'none'; upgrade-insecure-requests
+
+# CSS and JS file names include a fingerprint of their contents, so browsers can keep them for a year;
+# a rebuild gives new names, so visitors always get the latest version.
+/az-resource-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/california-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/nevada-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/colorado-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/new-york-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/new-mexico-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
