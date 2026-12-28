@@ -1,3 +1,8 @@
+/*!
+ * new-mexico-resources-guide/assets/guide.a66bd49f23.css | coreymcdaniel.com
+ * Author: Corey McDaniel | https://coreymcdaniel.com
+ * Copyright (c) 2026 Corey McDaniel | See LICENSE
+ */
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
 :root{--fs:20px;--bg:#0d1117;--ink:#f4f5f7;--soft:#c3c9d4;--muted:#9aa3b2;--accent:#f2b544;--accent-ink:#1a1405;
 --edge:rgba(255,255,255,.14);--edge2:rgba(255,255,255,.22);--hi:rgba(255,255,255,.18)}
@@ -130,7 +135,7 @@ footer a{color:var(--soft);font-weight:600}
 /* report */
 .reportlink{display:inline-block;margin-top:14px;font-size:.88rem;font-weight:600;color:var(--muted)}
 .report{margin-top:28px;border-radius:24px;padding:24px}
-.report h2{margin:0 0 8px;font-weight:800;font-size:1.4rem}
+.report h2,.report .report__title{margin:0 0 8px;font-weight:800;font-size:1.4rem}
 .report p{color:var(--soft);margin:0 0 12px}
 .report label{display:block;font-weight:700;margin:14px 0 6px}
 .report select,.report textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
