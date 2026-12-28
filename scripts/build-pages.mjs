@@ -56,7 +56,50 @@ function toRoot(fromFile) {
 
 function rewriteHtml(html, file) {
   const up = toRoot(file);
-  return html.replace(/\b(href|src|action|poster)="\/(?!\/)([^"]*)"/g, (_, attr, path) => `${attr}="${up}${path}"`);
+  const rewritten = html.replace(/\b(href|src|action|poster)="\/(?!\/)([^"]*)"/g, (_, attr, path) => `${attr}="${up}${path}"`);
+  return replaceReportForm(rewritten, file);
+}
+
+// The "Report a Problem" form posts to forms.coreymcdaniel.com, which only
+// accepts requests from coreymcdaniel.com. On the GitHub Pages copies the
+// browser blocks the request, so the form can never send. In docs/ the form is
+// hidden and a short note is shown instead, linking to the same form on coreymcdaniel.com
+// and to this repository's issues. The root copies are not changed.
+const REPORT_NOTES = {
+  en: {
+    text: "This copy is on GitHub Pages, where this form cannot send messages. To report a problem or suggest a resource, please use the same form on coreymcdaniel.com, or open an issue on GitHub.",
+    live: "Open the form on coreymcdaniel.com",
+    issue: "Open an issue on GitHub",
+  },
+  es: {
+    text: "Esta copia está en GitHub Pages, donde este formulario no puede enviar mensajes. Para reportar un problema o sugerir un recurso, usa el mismo formulario en coreymcdaniel.com o abre un issue en GitHub.",
+    live: "Abrir el formulario en coreymcdaniel.com",
+    issue: "Abrir un issue en GitHub",
+  },
+  ru: {
+    text: "Эта копия размещена на GitHub Pages, где эта форма не может отправлять сообщения. Чтобы сообщить о проблеме или предложить ресурс, воспользуйтесь той же формой на coreymcdaniel.com или создайте issue на GitHub.",
+    live: "Открыть форму на coreymcdaniel.com",
+    issue: "Создать issue на GitHub",
+  },
+};
+
+function replaceReportForm(html, file) {
+  // The form stays in the page, hidden, because the guide script attaches to it
+  // and to the "report" links. Removing it would stop that script early.
+  const form = /<form id="rpform"/;
+  if (!form.test(html)) return html;
+  const lang = (html.match(/<html lang="([a-z]+)"/) || [])[1] || "en";
+  const note = REPORT_NOTES[lang] || REPORT_NOTES.en;
+  const canonical = (html.match(/<link rel="canonical" href="(https:\/\/coreymcdaniel\.com\/[^"]*)"/) || [])[1];
+  if (!canonical) {
+    console.error("No coreymcdaniel.com canonical link in " + file);
+    process.exit(1);
+  }
+  const replacement =
+    '<div class="rp-pages-note"><p>' + note.text + "</p>" +
+    '<div class="actions"><a class="btn primary" href="' + canonical + '#report">' + note.live + "</a>" +
+    '<a class="btn" href="https://github.com/coreymcdaniel/resource-guides/issues">' + note.issue + "</a></div></div>";
+  return html.replace(form, replacement + '<form id="rpform" hidden');
 }
 
 function rewriteCss(css, file) {

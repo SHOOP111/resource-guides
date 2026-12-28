@@ -58,6 +58,8 @@ These pages load their styles, scripts, font and icons with paths that start at 
 | New York | [new-york-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-york-resources-guide/) |
 | New Mexico | [new-mexico-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-mexico-resources-guide/) |
 
+The "Report a Problem or Suggest a Resource" form on each guide sends through a service that only accepts messages from coreymcdaniel.com, so it cannot send from GitHub Pages. On the GitHub Pages copies the form is hidden, and a short note in English, Spanish or Russian links to the same form on coreymcdaniel.com and to the issues in this repository. The root copies keep the working form for coreymcdaniel.com.
+
 The shared files the guides need from the coreymcdaniel.com site (the Inter font, the icons and `site.webmanifest`) are kept in `assets/` and `site.webmanifest` at the top of this repository, and the build copies them into `docs/`. Please do not edit files in `docs/` by hand, because the next build replaces them.
 
 ## How changes reach coreymcdaniel.com
