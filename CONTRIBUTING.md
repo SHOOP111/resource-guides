@@ -20,9 +20,12 @@ Please keep this project about help and local services for people in need. Finan
 
 1. Fork this repository and create a branch.
 2. Make your change in the right state folder, or add a new state folder named like the existing ones.
-3. Check the live guide on coreymcdaniel.com first, because the published pages may be newer than the copies here.
-4. Update this documentation if coverage changes, for example the list of states and cities in the README.
-5. Open a pull request that explains what changed and lists your sources.
+3. Edit the guide folders at the top of this repository, not the copies in `docs/`. The `docs/` folder is the GitHub Pages build and is replaced when it is rebuilt.
+4. To preview your change with the correct styles, run `node scripts/build-pages.mjs`, then open the `docs/` folder with a local web server, for example `python3 -m http.server` from the repository folder, and visit `docs/` in your browser. Opening the root guide folders directly can show them without styles.
+5. Update this documentation if coverage changes, for example the list of states and cities in the README.
+6. Open a pull request that explains what changed and lists your sources. You do not need to rebuild `docs/` in your pull request. I rebuild it after merging.
+
+A merged pull request updates this repository and the GitHub Pages copies. Publishing the change on coreymcdaniel.com is a separate step that I do from the coreymcdaniel.com source, as described in the [README](README.md#how-changes-reach-coreymcdanielcom).
 
 ## Please document everything well
 

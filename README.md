@@ -42,9 +42,35 @@ Please keep the two separate so each one stays clear for the people who use it.
 
 ## About the files
 
-[README.txt](README.txt) describes the folders and the hosting notes for placing these pages on coreymcdaniel.com. The published pages on coreymcdaniel.com are the versions visitors use, and they have been updated since the copies in this repository were added. If you suggest a change, please check the live guide first.
+[README.txt](README.txt) describes the folders and the hosting notes for placing these pages on coreymcdaniel.com.
 
-Each guide folder holds `index.html` and an `assets/` folder. The pages use files from the coreymcdaniel.com site, such as fonts and icons, so they are meant to be published there. On this repository's GitHub Pages site, please use the [landing page](https://coreymcdaniel.github.io/resource-guides/), which links to the live guides on coreymcdaniel.com. The guide folders there are the source copies, and their styles and links expect to be served from coreymcdaniel.com.
+Each guide folder holds `index.html` and an `assets/` folder. The guide folders at the top of this repository are exact copies of the pages in the coreymcdaniel.com source, so they can be copied to coreymcdaniel.com without changes. They were synced on December 28, 2026 with the `integration/corey-content` branch of the coreymcdaniel.com source, whose guide content matches the live guides. When coreymcdaniel.com is deployed, it adds a short author comment and its analytics script to each page and serves a minified stylesheet, so the deployed files are not byte for byte the same as these copies. The Arizona guide is also included in Spanish (`es/az-resource-guide/`) and Russian (`ru/az-resource-guide/`).
+
+These pages load their styles, scripts, font and icons with paths that start at the site root, such as `/az-resource-guide/assets/...` and `/assets/fonts/...`. That works on coreymcdaniel.com, but GitHub Pages serves this repository under `/resource-guides/`, so the root copies would load without styles there. For that reason GitHub Pages publishes the `docs/` folder instead. `docs/` holds the landing page and a copy of every guide in which `scripts/build-pages.mjs` rewrites those root paths to relative paths. Nothing else in the pages is changed, and the root copies stay untouched.
+
+| Page | GitHub Pages copy |
+|---|---|
+| Landing page | [resource-guides](https://coreymcdaniel.github.io/resource-guides/) |
+| Arizona | [az-resource-guide](https://coreymcdaniel.github.io/resource-guides/az-resource-guide/), [Español](https://coreymcdaniel.github.io/resource-guides/es/az-resource-guide/), [Русский](https://coreymcdaniel.github.io/resource-guides/ru/az-resource-guide/) |
+| California | [california-resources-guide](https://coreymcdaniel.github.io/resource-guides/california-resources-guide/) |
+| Nevada | [nevada-resources-guide](https://coreymcdaniel.github.io/resource-guides/nevada-resources-guide/) |
+| Colorado | [colorado-resources-guide](https://coreymcdaniel.github.io/resource-guides/colorado-resources-guide/) |
+| New York | [new-york-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-york-resources-guide/) |
+| New Mexico | [new-mexico-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-mexico-resources-guide/) |
+
+The shared files the guides need from the coreymcdaniel.com site (the Inter font, the icons and `site.webmanifest`) are kept in `assets/` and `site.webmanifest` at the top of this repository, and the build copies them into `docs/`. Please do not edit files in `docs/` by hand, because the next build replaces them.
+
+## How changes reach coreymcdaniel.com
+
+Merging a pull request here updates this repository and, after `docs/` is rebuilt, the GitHub Pages copies. It does **not** update coreymcdaniel.com by itself. The coreymcdaniel.com source is a separate, private repository, and nothing copies files between the two automatically.
+
+1. A contributor opens a pull request that changes a guide folder at the top of this repository, for example `nevada-resources-guide/index.html`, or adds a new state folder named like the existing ones.
+2. I review the change, including its sources, and merge it into `main`.
+3. I run `node scripts/build-pages.mjs` and commit the updated `docs/` folder, so the GitHub Pages copies show the change. `node scripts/build-pages.mjs --check` confirms that `docs/` is up to date.
+4. To publish on coreymcdaniel.com, I copy the changed guide folder, and any new share image in `images/`, from this repository into the same path in the coreymcdaniel.com source, on its `integration/corey-content` branch. The Spanish and Russian Arizona pages are generated there from translation files, so a change to the English Arizona guide also needs those translations updated.
+5. The coreymcdaniel.com site is then built and deployed as usual, and I check the live guide.
+
+Until step 5 is done, the live guide on coreymcdaniel.com can be older than the copy here. Each guide keeps its canonical link to coreymcdaniel.com, so search engines treat the coreymcdaniel.com page as the main version.
 
 ## Contributors and recognition
 
