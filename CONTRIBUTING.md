@@ -1,0 +1,42 @@
+# Contributing to the State Resource Guides
+
+Thank you for helping. These guides point people to assistance and outreach in their state and city, such as veterans assistance, food, shelter, housing, health care, jobs, benefits and legal help. You do not need to be a developer to contribute.
+
+Please keep this project about help and local services for people in need. Financial services, startup funding, starting a business, organizing money and investing basics belong in [Startup Funding](https://github.com/coreymcdaniel/government-funding-pathways).
+
+## What help is needed
+
+- Guides for the 44 states that are not covered yet, until all 50 states are included. Covered today: Arizona, California, Nevada, Colorado, New York and New Mexico.
+- More cities within each state, organized clearly by state and city.
+- Ideas for other resources and services that would help people in each city, such as veterans assistance.
+- A clearer, more user-friendly design that is easy to read, including on phones.
+- Corrections to outdated phone numbers, addresses, hours, eligibility or links.
+
+## Ways to contribute
+
+**Share an idea, a resource or a correction.** Open an [issue](https://github.com/coreymcdaniel/resource-guides/issues). Say which state and city it is for, what the resource is, and include the official link if you have one.
+
+**Send a pull request.**
+
+1. Fork this repository and create a branch.
+2. Make your change in the right state folder, or add a new state folder named like the existing ones.
+3. Check the live guide on coreymcdaniel.com first, because the published pages may be newer than the copies here.
+4. Update this documentation if coverage changes, for example the list of states and cities in the README.
+5. Open a pull request that explains what changed and lists your sources.
+
+## Please document everything well
+
+Every resource should include:
+
+- **Official source:** a link to the official organization, agency or program page
+- **Eligibility:** who can use it, in plain language, when the source says so
+- **Contact details:** phone number, address, hours, and website, as listed by the official source
+- **State and city:** the state, and the city or area the resource serves
+- **Last verified date:** the date you checked the information
+- **Documentation updates:** update the README or other docs in the same change whenever a state, city or section is added or changed
+
+Please do not add guessed details, unofficial listings, or anyone's private personal information. Write in plain, simple language that is easy to read and understand.
+
+## Thank you
+
+Thank you to everyone who helps and does their part to make a difference. Some things may seem easy to us, but when someone is trying to figure it out, and they are in one of the worst places they never thought they would be, a little simple information that is easy to read and understand can save someone's life.
