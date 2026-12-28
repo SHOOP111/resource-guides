@@ -31,7 +31,7 @@ Anyone can help, and you do not need to be a developer.
 4. **Ideas.** What else would help people who need resources and services in their city, such as veterans assistance, food, housing, health care, jobs or legal help? Please share your thoughts in an issue so the information can be organized well by state and city.
 5. **Corrections.** If a phone number, address, hour or link is wrong or out of date, please tell us.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help, or reply in the [help wanted issue](https://github.com/coreymcdaniel/resource-guides/issues/1).
 
 ## What belongs here, and what belongs in Startup Funding
 
