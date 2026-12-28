@@ -37,6 +37,12 @@ Every resource should include:
 
 Please do not add guessed details, unofficial listings, or anyone's private personal information. Write in plain, simple language that is easy to read and understand.
 
+## Contributors and recognition
+
+Everyone who helps will be credited. If you open a pull request and it is merged, you will be listed by name or GitHub handle in [CONTRIBUTORS.md](CONTRIBUTORS.md), and a merged pull request counts toward GitHub's Pull Shark achievement. You can open the pull request yourself from your own fork.
+
+You do not need to write code to be recognized. If you suggest a resource, a city, a correction or a design idea in an issue, and it is used, I will credit you by name or GitHub handle on the contributors list as well.
+
 ## Thank you
 
 Thank you to everyone who helps and does their part to make a difference. Some things may seem easy to us, but when someone is trying to figure it out, and they are in one of the worst places they never thought they would be, a little simple information that is easy to read and understand can save someone's life.

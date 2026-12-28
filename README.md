@@ -44,7 +44,13 @@ Please keep the two separate so each one stays clear for the people who use it.
 
 [README.txt](README.txt) describes the folders and the hosting notes for placing these pages on coreymcdaniel.com. The published pages on coreymcdaniel.com are the versions visitors use, and they have been updated since the copies in this repository were added. If you suggest a change, please check the live guide first.
 
-Each guide folder holds `index.html` and an `assets/` folder. The pages use files from the coreymcdaniel.com site, such as fonts and icons, so they are meant to be published there.
+Each guide folder holds `index.html` and an `assets/` folder. The pages use files from the coreymcdaniel.com site, such as fonts and icons, so they are meant to be published there. On this repository's GitHub Pages site, please use the [landing page](https://coreymcdaniel.github.io/resource-guides/), which links to the live guides on coreymcdaniel.com. The guide folders there are the source copies, and their styles and links expect to be served from coreymcdaniel.com.
+
+## Contributors and recognition
+
+Everyone who helps will be credited. If you open a pull request and it is merged, you will be listed by name or GitHub handle in [CONTRIBUTORS.md](CONTRIBUTORS.md), and a merged pull request counts toward GitHub's Pull Shark achievement. You can open the pull request yourself from your own fork.
+
+You do not need to write code to be recognized. If you suggest a resource, a city, a correction or a design idea in an issue, and it is used, I will credit you by name or GitHub handle on the contributors list as well.
 
 ## Thank you
 
