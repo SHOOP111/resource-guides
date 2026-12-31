@@ -1,6 +1,6 @@
 # State Resource Guides
 
-Free, large-print guides that help people find assistance and outreach in their state and city. Each guide lists food banks, free meals, shelter, showers, warming and cooling places, health care, jobs, benefits, legal help, veterans assistance and other local services, with addresses, hours, phone numbers and official links.
+Free, large-print guides that help people find assistance and outreach in their state and city. The guides list food banks, free meals, shelter, showers, warming and cooling places, health care, jobs, benefits, legal help, veterans assistance and other local services, with addresses, hours, phone numbers and official links.
 
 These guides are for **people who need help and services**. They are separate from [Startup Funding](https://github.com/coreymcdaniel/government-funding-pathways), which is about financial services, government and startup funding, starting a business, organizing money and building financial security.
 
@@ -17,7 +17,7 @@ The guides are published on coreymcdaniel.com:
 | New York | New York City, all 5 boroughs | [New York Resources Guide](https://coreymcdaniel.com/new-york-resources-guide/) |
 | New Mexico | Albuquerque and Santa Fe | [New Mexico Resources Guide](https://coreymcdaniel.com/new-mexico-resources-guide/) |
 
-That is **6 states** today. The other 44 states are not covered yet.
+The six guides above are live on coreymcdaniel.com. This repository also includes a [Massachusetts guide](massachusetts-resources-guide/) with statewide help and local services in Boston, Worcester and Springfield. That brings repository coverage to **7 states**.
 
 Related Arizona directory: [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/) ([repository](https://github.com/coreymcdaniel/CMD-Resource-Hub-Arizona)).
 
@@ -25,7 +25,7 @@ Related Arizona directory: [CMD Resource Hub Arizona](https://azhub.coreymcdanie
 
 Anyone can help, and you do not need to be a developer.
 
-1. **More states.** Please help add the other 44 states until all 50 are covered.
+1. **More states.** Please help add the other 43 states until all 50 are covered.
 2. **More cities.** After the states, add city-level information so people can find help close to home.
 3. **A more fitting, user-friendly design.** Ideas for a clearer, friendlier layout that is easy to read on a phone, including large print, are welcome.
 4. **Ideas.** What else would help people who need resources and services in their city, such as veterans assistance, food, housing, health care, jobs or legal help? Please share your thoughts in an issue so the information can be organized well by state and city.
@@ -44,7 +44,7 @@ Please keep the two separate so each one stays clear for the people who use it.
 
 [README.txt](README.txt) describes the folders and the hosting notes for placing these pages on coreymcdaniel.com.
 
-Each guide folder holds `index.html` and an `assets/` folder. The guide folders at the top of this repository are exact copies of the pages in the coreymcdaniel.com source, so they can be copied to coreymcdaniel.com without changes. They were synced on December 28, 2026 with the `integration/corey-content` branch of the coreymcdaniel.com source, whose guide content matches the live guides. When coreymcdaniel.com is deployed, it adds a short author comment and its analytics script to each page and serves a minified stylesheet, so the deployed files are not byte for byte the same as these copies. The Arizona guide is also included in Spanish (`es/az-resource-guide/`) and Russian (`ru/az-resource-guide/`).
+Each guide folder holds `index.html` and an `assets/` folder. The six guide folders listed under Live guides started as exact copies of the pages in the coreymcdaniel.com source, so they can be copied to coreymcdaniel.com without changes. Those six were synced on December 28, 2026 with the `integration/corey-content` branch of the coreymcdaniel.com source, whose guide content matches the live guides. When coreymcdaniel.com is deployed, it adds a short author comment and its analytics script to each page and serves a minified stylesheet, so the deployed files are not byte for byte the same as these copies. The Arizona guide is also included in Spanish (`es/az-resource-guide/`) and Russian (`ru/az-resource-guide/`).
 
 These pages load their styles, scripts, font and icons with paths that start at the site root, such as `/az-resource-guide/assets/...` and `/assets/fonts/...`. That works on coreymcdaniel.com, but GitHub Pages serves this repository under `/resource-guides/`, so the root copies would load without styles there. For that reason GitHub Pages publishes the `docs/` folder instead. `docs/` holds the landing page and a copy of every guide in which `scripts/build-pages.mjs` rewrites those root paths to relative paths. Nothing else in the pages is changed, and the root copies stay untouched.
 
@@ -57,8 +57,11 @@ These pages load their styles, scripts, font and icons with paths that start at 
 | Colorado | [colorado-resources-guide](https://coreymcdaniel.github.io/resource-guides/colorado-resources-guide/) |
 | New York | [new-york-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-york-resources-guide/) |
 | New Mexico | [new-mexico-resources-guide](https://coreymcdaniel.github.io/resource-guides/new-mexico-resources-guide/) |
+| Massachusetts | [massachusetts-resources-guide](https://coreymcdaniel.github.io/resource-guides/massachusetts-resources-guide/) |
 
-The "Report a Problem or Suggest a Resource" form on each guide sends through a service that only accepts messages from coreymcdaniel.com, so it cannot send from GitHub Pages. On the GitHub Pages copies the form is hidden, and a short note in English, Spanish or Russian links to the same form on coreymcdaniel.com and to the issues in this repository. The root copies keep the working form for coreymcdaniel.com.
+The Massachusetts guide links directly to GitHub issues for corrections. Its phone numbers and hours are in the HTML, so you can read or print them without JavaScript. With JavaScript, choose a city or search by service, then print the matching listings. Each city includes statewide services.
+
+The "Report a Problem or Suggest a Resource" form on the six original guides sends through a service that only accepts messages from coreymcdaniel.com, so it cannot send from GitHub Pages. On the GitHub Pages copies the form is hidden, and a short note in English, Spanish or Russian links to the same form on coreymcdaniel.com and to the issues in this repository. The root copies keep the working form for coreymcdaniel.com.
 
 The shared files the guides need from the coreymcdaniel.com site (the Inter font, the icons and `site.webmanifest`) are kept in `assets/` and `site.webmanifest` at the top of this repository, and the build copies them into `docs/`. Please do not edit files in `docs/` by hand, because the next build replaces them.
 

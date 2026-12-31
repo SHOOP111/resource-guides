@@ -1,6 +1,6 @@
-# --- Resource guides (Arizona, California, Nevada, Colorado, New York, New Mexico) ---------------------------
+# --- Resource guides (Arizona, California, Nevada, Colorado, New York, New Mexico, Massachusetts) ---------------------------
 # Paste this block into _headers below the /contact block. It is the same policy as /contact: Cloudflare Turnstile
-# plus the forms app, because each guide has a Report a Problem form that posts to forms.coreymcdaniel.com/f/contact.
+# plus the forms app for the six guides with a Report a Problem form. Massachusetts uses only the cache rule below.
 # The pages have no inline code or styles (CSS and JS are files in each page's folder) and use the site's own fonts.
 # Nothing here was applied to the live site.
 /az-resource-guide
@@ -55,6 +55,9 @@
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 /new-york-resources-guide/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/massachusetts-resources-guide/assets/*
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 /new-mexico-resources-guide/assets/*
