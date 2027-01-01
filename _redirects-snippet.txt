@@ -8,3 +8,4 @@
 /colorado-resources-guide.html     /colorado-resources-guide/   301
 /new-york-resources-guide.html     /new-york-resources-guide/   301
 /new-mexico-resources-guide.html   /new-mexico-resources-guide/   301
+/massachusetts-resources-guide.html   /massachusetts-resources-guide/   301

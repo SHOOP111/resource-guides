@@ -7,6 +7,7 @@ RESOURCE GUIDES
      colorado-resources-guide/     -> coreymcdaniel.com/colorado-resources-guide/
      new-york-resources-guide/     -> coreymcdaniel.com/new-york-resources-guide/
      new-mexico-resources-guide/   -> coreymcdaniel.com/new-mexico-resources-guide/
+     massachusetts-resources-guide/ -> coreymcdaniel.com/massachusetts-resources-guide/
  
    Each folder holds index.html and an assets/ folder with its CSS and JS files.
    (The file names include a fingerprint, so browsers can cache them for a year and still get updates.)
@@ -15,16 +16,16 @@ RESOURCE GUIDES
 2. Copy the files in images/ into your site's images/ folder (share pictures for each page).
 
 3. Paste _headers-snippet.txt into _headers, below the /contact block.
-   Without it, the Report a Problem form on these pages cannot send.
+   The original six guides need it to submit their forms. Massachusetts links to GitHub issues directly.
    It also tells browsers to cache each page's assets/ files for a year.
 
 4. Optional: paste _redirects-snippet.txt into _redirects.
    Your existing /free-and-cheap-hacks -> /az-resource-guide/ redirect stays as it is.
 
-5. Add the six addresses in sitemap-resource-guides.xml to your sitemap.xml
+5. Add the seven addresses in sitemap-resource-guides.xml to your sitemap.xml
    (/az-resource-guide/ is already in it).
 
-SPEED, SECURITY AND SEO (checked with Google Lighthouse, mobile, under the site's security rules)
+SPEED, SECURITY AND SEO FOR THE ORIGINAL SIX GUIDES (checked with Google Lighthouse, mobile, under the site's security rules)
    Performance 99-100, Accessibility 100, Best Practices 100, SEO 100 on all six pages.
    - No code or styles inside the pages; strict Content-Security-Policy, same as /contact.
    - No outside fonts or trackers; the site's own Inter font is preloaded.
