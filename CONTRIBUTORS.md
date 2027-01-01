@@ -8,6 +8,10 @@ Thank you to everyone who helps with the state resource guides. This list credit
 
 ## Contributors
 
-No outside contributions have been added yet. When your pull request is merged, or when a resource, correction or idea you suggest in an issue is used, you will be added here by name or GitHub handle.
+### Massachusetts
+
+- [@SHOOP111](https://github.com/SHOOP111): Massachusetts guide for Boston, Worcester, Springfield and statewide services ([#2](https://github.com/coreymcdaniel/resource-guides/pull/2))
+
+When your pull request is merged, or when a resource, correction or idea you suggest in an issue is used, you will be added here by name or GitHub handle.
 
 If you would rather not be listed, just say so and I will leave your name off.
